@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Better Off® — Creative Subscriptions &amp; Bundled Projects</title>
+  <meta name="description" content="Premium quality creative at lean rates for growing businesses. Packaged as subscriptions or bundled projects." />
+  <meta name="theme-color" content="#e6e7df" />
+  <meta property="og:title" content="Better Off Studio — Creative Subscription Hero" />
+  <meta property="og:description" content="Wireframe BO®S globe preloader lifting into a warm stone-ivory editorial grid and giant horizontally moving cropped display typography marquee with inline showcase cards." />
+  <meta property="og:type" content="website" />
+  <link rel="preload" as="image" href="./assets/showcase-mobile.jpg" fetchpriority="high" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Wireframe BO®S Globe Preloader Curtain (Frames 1–3) -->
+  <div class="globe-preloader" id="globePreloader" aria-hidden="true">
+    <div class="globe-badge-wrap">
+      <svg class="bos-globe-svg" viewBox="0 0 220 112" width="168" height="86" fill="none">
+        <!-- Outer Oval & Latitude Lines -->
+        <ellipse cx="110" cy="56" rx="102" ry="49" stroke="#FFFFFF" stroke-width="2.4" />
+        <path d="M25 29C58 37 162 37 195 29" stroke="#FFFFFF" stroke-width="2.1" />
+        <path d="M25 83C58 75 162 75 195 83" stroke="#FFFFFF" stroke-width="2.1" />
+        <!-- Inner Meridian Ellipses -->
+        <ellipse class="meridian-outer" cx="110" cy="56" rx="62" ry="49" stroke="#FFFFFF" stroke-width="2.2" />
+        <ellipse class="meridian-inner" cx="110" cy="56" rx="26" ry="49" stroke="#FFFFFF" stroke-width="2.1" />
+        <line x1="110" y1="7" x2="110" y2="105" stroke="#FFFFFF" stroke-width="2.1" />
+        <!-- Center Equator Pill w/ BO®S Type -->
+        <rect x="65" y="38" width="90" height="36" rx="18" fill="#141414" stroke="#FFFFFF" stroke-width="2.4" />
+        <text
+          x="110"
+          y="63"
+          text-anchor="middle"
+          fill="#FFFFFF"
+          font-family="Inter, sans-serif"
+          font-weight="700"
+          font-size="21"
+          letter-spacing="-0.03em"
+        >BO<tspan baseline-shift="super" font-size="11">®</tspan>S</text>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Full-Viewport Warm Ivory Editorial Hero (Frames 4–6) -->
+  <header class="ivory-hero" id="top">
+    <!-- Top 3-Zone Editorial Navigation -->
+    <nav class="editorial-nav" aria-label="Primary Navigation">
+      <a href="#top" class="brand-mark" id="replayGlobeLink" title="Replay BO®S Globe Intro">
+        <span data-content="brandName">Better Off</span><sup>®</sup>
+      </a>
+
+      <ul class="center-nav-links">
+        <li><a href="#overview" class="is-active" data-nav="overview" data-content="nav1">Overview</a></li>
+        <li><a href="#work" data-nav="work" data-content="nav2">Work</a></li>
+        <li><a href="#feed" data-nav="feed" data-content="nav3">Feed</a></li>
+      </ul>
+
+      <div class="right-nav-slot">
+        <a href="#pricing" class="pricing-link" data-content="navPricing">Pricing</a>
+      </div>
+    </nav>
+
+    <!-- Middle Two-Column Editorial Grid -->
+    <div class="hero-editorial-grid" id="overview">
+      <!-- Left Kickoff Micro-Column -->
+      <div class="kickoff-aside">
+        <p class="kickoff-copy" data-content="asideCopy">
+          Pick a plan, submit a job request, and your project will kickoff within 24 hours.
+        </p>
+        <a href="#pricing" class="explore-plans-link">
+          <span data-content="exploreLabel">Explore Plans</span>
+          <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <!-- Right Main Line-Masked Statement -->
+      <div class="statement-column">
+        <h1 class="editorial-statement" aria-label="Premium quality creative at lean rates for growing businesses. Packaged as subscriptions or bundled projects.">
+          <span class="stmt-mask"><span class="stmt-line s1" data-content="stmtLine1">Premium quality creative at lean rates</span></span>
+          <span class="stmt-mask"><span class="stmt-line s2" data-content="stmtLine2">for growing businesses. Packaged as</span></span>
+          <span class="stmt-mask"><span class="stmt-line s3" data-content="stmtLine3">subscriptions or bundled projects.</span></span>
+        </h1>
+      </div>
+    </div>
+
+    <!-- Bottom Giant Horizontally Moving Cropped Typography Marquee with Inline Images -->
+    <div class="giant-marquee-band" aria-label="Subscribe creative showcase marquee">
+      <div class="marquee-track" id="marqueeTrack">
+        <!-- Track Group A -->
+        <div class="marquee-group">
+          <span class="giant-word" data-content="marqueeWord1">SUBSCRIBE</span>
+          <button type="button" class="inline-media-tile" data-project="mobile" aria-label="Inspect Mobile OS Design Sprint">
+            <img src="./assets/showcase-mobile.jpg" alt="Vibrant blue angled smartphone interface design showcase" width="900" height="675" />
+          </button>
+          <span class="giant-word" data-content="marqueeWord2">BUNDLED</span>
+          <button type="button" class="inline-media-tile" data-project="hardware" aria-label="Inspect Modular Hardware Brand System">
+            <img src="./assets/showcase-hardware.jpg" alt="Precision anodized aluminum and matte black hardware showcase" width="900" height="675" />
+          </button>
+        </div>
+        <!-- Track Group B (Seamless Infinite Clone) -->
+        <div class="marquee-group" aria-hidden="true">
+          <span class="giant-word" data-content="marqueeWord1">SUBSCRIBE</span>
+          <button type="button" class="inline-media-tile" data-project="mobile" tabindex="-1">
+            <img src="./assets/showcase-mobile.jpg" alt="" width="900" height="675" />
+          </button>
+          <span class="giant-word" data-content="marqueeWord2">BUNDLED</span>
+          <button type="button" class="inline-media-tile" data-project="hardware" tabindex="-1">
+            <img src="./assets/showcase-hardware.jpg" alt="" width="900" height="675" />
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Below-the-Fold Work, Feed & Pricing Sections -->
+  <main class="studio-sections">
+    <section class="work-section" id="work">
+      <div class="sec-top">
+        <span class="sec-index">(01) SELECTED WORK</span>
+        <h2>Senior design &amp; motion output without agency overhead.</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-card">
+          <div class="work-thumb">
+            <img src="./assets/showcase-mobile.jpg" alt="Kinetix Mobile Design System" loading="lazy" width="900" height="675" decoding="async" />
+          </div>
+          <div class="work-meta">
+            <h3>Kinetix OS — Product &amp; Iconography</h3>
+            <span>Subscription &middot; 3-Week Sprint</span>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-thumb">
+            <img src="./assets/showcase-hardware.jpg" alt="FieldUnit Industrial Launch" loading="lazy" width="900" height="675" decoding="async" />
+          </div>
+          <div class="work-meta">
+            <h3>FieldUnit — 3D Visual Identity &amp; Web</h3>
+            <span>Bundled Project &middot; Full Launch</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="pricing-section" id="pricing">
+      <div class="sec-top">
+        <span class="sec-index">(02) TRANSPARENT PLANS</span>
+        <h2>Pause or scale anytime. Kickoff within 24 hours.</h2>
+      </div>
+
+      <div class="billing-toggle-row" id="feed">
+        <button type="button" class="mode-pill is-selected" data-plan-mode="subscription">Monthly Subscription</button>
+        <button type="button" class="mode-pill" data-plan-mode="bundled">Bundled Project</button>
+      </div>
+
+      <div class="plans-grid" id="plansGrid">
+        <article class="plan-card">
+          <span class="plan-badge">Core Creative</span>
+          <div class="plan-price" id="priceCore">$4,800<span>/mo</span></div>
+          <p>Dedicated senior design director + one active workstream for brand, product UI, and web.</p>
+          <ul>
+            <li>24–48 hour turnaround</li>
+            <li>Async Slack &amp; Figma workspace</li>
+            <li>Pause or cancel anytime</li>
+          </ul>
+          <button type="button" class="plan-cta" data-select-plan="Core Creative">Start 24h Kickoff &rarr;</button>
+        </article>
+
+        <article class="plan-card is-featured">
+          <span class="plan-badge">Pro Studio + Motion</span>
+          <div class="plan-price" id="pricePro">$7,600<span>/mo</span></div>
+          <p>Two concurrent workstreams including 3D direction, interactive WebGL/front-end build, and design systems.</p>
+          <ul>
+            <li>Dual parallel requests</li>
+            <li>Full front-end &amp; motion craft</li>
+            <li>Weekly creative strategy sync</li>
+          </ul>
+          <button type="button" class="plan-cta" data-select-plan="Pro Studio + Motion">Start 24h Kickoff &rarr;</button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project / Kickoff Drawer Dialog -->
+  <div class="studio-modal" id="studioModal" role="dialog" aria-modal="true" aria-labelledby="studioModalTitle" hidden>
+    <div class="studio-modal-card">
+      <button type="button" class="studio-modal-close" id="studioModalClose" aria-label="Close">&times;</button>
+      <span class="sec-index" id="studioModalTag">24-HOUR KICKOFF</span>
+      <h3 id="studioModalTitle">Reserve Your Kickoff Slot</h3>
+      <p id="studioModalDesc">Submit your brief link or email and a creative partner will reply within 2 business hours.</p>
+      <form class="kickoff-form" id="kickoffForm">
+        <input type="email" name="email" placeholder="you@company.com" required aria-label="Work email" />
+        <input type="text" name="goal" placeholder="What are we building first?" required aria-label="Project summary" />
+        <button type="submit" class="plan-cta">Submit Request &rarr;</button>
+        <p class="kickoff-confirm" id="kickoffConfirm" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
